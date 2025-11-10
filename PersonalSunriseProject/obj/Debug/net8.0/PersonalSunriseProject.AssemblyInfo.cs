@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PersonalSunriseProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e212ef0e577384872a57c0cd291b86acd4003e98")]
 [assembly: System.Reflection.AssemblyProductAttribute("PersonalSunriseProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PersonalSunriseProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

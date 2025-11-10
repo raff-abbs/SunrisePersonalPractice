@@ -108,3 +108,4 @@ C:\Users\rabbasi\source\repos\PersonalSunriseProject\PersonalSunriseProject\obj\
 C:\Users\rabbasi\source\repos\PersonalSunriseProject\PersonalSunriseProject\obj\Debug\net8.0\PersonalSunriseProject.pdb
 C:\Users\rabbasi\source\repos\PersonalSunriseProject\PersonalSunriseProject\obj\Debug\net8.0\PersonalSunriseProject.genruntimeconfig.cache
 C:\Users\rabbasi\source\repos\PersonalSunriseProject\PersonalSunriseProject\obj\Debug\net8.0\ref\PersonalSunriseProject.dll
+C:\Users\rabbasi\source\repos\PersonalSunriseProject\PersonalSunriseProject\obj\Debug\net8.0\PersonalSunriseProject.sourcelink.json
