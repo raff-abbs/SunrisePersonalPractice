@@ -61,7 +61,7 @@ namespace PersonalSunriseProject.StepDefinitions
             else
             {
                 Assert.Fail();
-                Console.WriteLine("Fail");
+                Console.WriteLine("Failed");
             }
         }
 
